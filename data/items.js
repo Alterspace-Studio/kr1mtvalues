@@ -459,7 +459,7 @@ window.ITEMS = [
     value: 3900000, demand: 8, trend: null, tradeable: true, limited: true, stock: null,
     stats: { pvp: 10, vfm: 4.5},
     obtain: "", updated: "2026-11-29",
-    history: [{"date": "2025-10-30", "value": 900000}, {"date": "2026-11", "value": 5000000}, {"date": "2026-11-29", "value": 700000}, {"date": "2026-11-29", "value": 3900000}],
+    history: [{"date": "2025-10-30", "value": 900000}, {"date": "2026-11", "value": 5000000}, {"date": "2026-11-29", "value": 3900000}],
     starHistory: {"fresh": [{"date": "2026-11-02", "value": 4440000}]},
     image: "images/super-a14.png",
     note: "Fighter jet. Released 2025-04-19.", noteKo: "전투기. 2025-04-19 출시.",
