@@ -32,6 +32,16 @@ window.SITE = {
 
 window.ITEMS = [
   {
+    id: "an-12-spectre", name: "AN-12 Spectre", category: "Air",
+    aliases: ["AN12 Spectre", "AN-12", "AN12"],
+    value: 15000000, demand: null, trend: null, tradeable: true, limited: false, stock: null,
+    stats: { pvp: null, vfm: null, diff: null },
+    obtain: "", updated: "2026-11-28",
+    history: [{"date": "2026-11-28", "value": 15000000}],
+    image: "",
+    note: "", noteKo: "",
+  },
+  {
     id: "le-gold-bismarck", name: "LE Gold Bismarck", category: "Naval",
     aliases: ["Gbis", "Gold Bismarck", "Gold Bismark", "LE1000 Bismarck", "골비스", "골비", "골드 비스마르크"],
     value: 14000000, demand: 8, trend: "up", tradeable: true, limited: true, stock: 1000,
