@@ -337,6 +337,13 @@ table.changes tbody tr[data-id]:hover { background: var(--sunk); }
 .s1 polyline { stroke: var(--s1); } .s1 .s-dot, .s-key.s1 i { fill: var(--s1); background: var(--s1); }
 .s2 polyline { stroke: var(--s2); } .s2 .s-dot, .s-key.s2 i { fill: var(--s2); background: var(--s2); }
 .s3 polyline { stroke: var(--s3); } .s3 .s-dot, .s-key.s3 i { fill: var(--s3); background: var(--s3); }
+.s-line .s-peak-ring { fill: var(--card); stroke-width: 2.5; }
+.s-line .s-peak-label { font-size: 11px; font-weight: 800; paint-order: stroke; stroke: var(--card); stroke-width: 3px; stroke-linejoin: round; }
+.s1 .s-peak-ring, .s1 .s-peak-label { stroke: var(--s1); fill: var(--s1); }
+.s2 .s-peak-ring, .s2 .s-peak-label { stroke: var(--s2); fill: var(--s2); }
+.s3 .s-peak-ring, .s3 .s-peak-label { stroke: var(--s3); fill: var(--s3); }
+.sfresh .s-peak-ring, .sfresh .s-peak-label { stroke: var(--sfresh); fill: var(--sfresh); }
+.c-peak-ring { fill: var(--card); stroke: var(--accent); stroke-width: 2.5; pointer-events: none; }
 .s-legend { display: flex; flex-wrap: wrap; gap: 8px 16px; margin-top: 10px; font-size: 13px; color: var(--muted); }
 .s-key { display: inline-flex; align-items: center; gap: 6px; font-weight: 600; }
 .s-key i { width: 10px; height: 10px; border-radius: 50%; display: inline-block; }
