@@ -264,6 +264,7 @@ function chart(history, title, show) {
     <path class="c-area" d="${area}"/>
     <path class="c-line" d="${d}"/>
     ${pts.map((p, i) => `<g class="c-pt"><circle class="c-hit" cx="${p[0]}" cy="${p[1]}" r="12"/><circle class="c-dot${i === pts.length - 1 ? " last" : ""}" cx="${p[0]}" cy="${p[1]}" r="${i === pts.length - 1 ? 5 : 3.5}"/><title>${esc(history[i].date)}: ${show(vs[i])}</title></g>`).join("")}
+    <circle class="c-peak-ring" cx="${pts[hiIdx][0]}" cy="${pts[hiIdx][1]}" r="7"/>
     ${shown.map((i) => label(i, !below(i))).join("")}
     ${xLabels.map((i) => `<text class="c-axis" x="${pts[i][0]}" y="${H - 8}" text-anchor="${i === 0 ? "start" : i === pts.length - 1 ? "end" : "middle"}">${esc(dlabel(history[i].date))}</text>`).join("")}
   </svg></div>`;
@@ -413,7 +414,9 @@ function starChart(it) {
   const xl = []; dates.forEach((d, i) => { const x = X(mon(d)); if (i === dates.length - 1) { while (xl.length && x - X(mon(xl.at(-1))) < 70) xl.pop(); xl.push(d); } else if (!xl.length || x - X(mon(xl.at(-1))) >= 70) xl.push(d); });
   const series = keys.map((k) => {
     const h = [...it.starHistory[k]].sort((a, b) => mon(a.date) - mon(b.date)), pts = h.map((p) => [X(mon(p.date)), Y(p.value)]);
-    return `<g class="s-line s${esc(k)}">${pts.length > 1 ? `<polyline points="${pts.map((p) => p.join(",")).join(" ")}"/>` : ""}${pts.map((p, i) => `<g class="c-pt"><circle class="c-hit" cx="${p[0]}" cy="${p[1]}" r="12"/><circle class="s-dot" cx="${p[0]}" cy="${p[1]}" r="${i === pts.length - 1 ? 5 : 3.5}"/><title>${esc(lab(k))} ${esc(h[i].date)}: ${gem(h[i].value)}</title></g>`).join("")}</g>`;
+    const peakIndex = h.reduce((best, p, i) => p.value > h[best].value ? i : best, 0);
+    const peak = pts[peakIndex];
+    return `<g class="s-line s${esc(k)}">${pts.length > 1 ? `<polyline points="${pts.map((p) => p.join(",")).join(" ")}"/>` : ""}${pts.map((p, i) => `<g class="c-pt"><circle class="c-hit" cx="${p[0]}" cy="${p[1]}" r="12"/><circle class="s-dot" cx="${p[0]}" cy="${p[1]}" r="${i === pts.length - 1 ? 5 : 3.5}"/><title>${esc(lab(k))} ${esc(h[i].date)}: ${gem(h[i].value)}</title></g>`).join("")}<circle class="s-peak-ring" cx="${peak[0]}" cy="${peak[1]}" r="7"><title>${esc(lab(k))} 최고점 ${esc(h[peakIndex].date)}: ${gem(h[peakIndex].value)}</title></circle><text class="s-peak-label" x="${peak[0]}" y="${Math.max(TP + 12, peak[1] - 11)}" text-anchor="middle">${esc(compact(h[peakIndex].value))}</text></g>`;
   }).join("");
   // 값이 있는 단계만 표시
   const legend = keys.map((k) => `<span class="s-key s${esc(k)}"><i></i>${esc(lab(k))} <b>${gem(it.starHistory[k].at(-1).value)}</b></span>`).join("");
