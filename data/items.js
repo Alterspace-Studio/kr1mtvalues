@@ -251,7 +251,7 @@ window.ITEMS = [
     value: 2200000, range: [2200000, 2500000], demand: 8, trend: "up", tradeable: true, limited: true, stock: null,
     stats: { pvp: 9, vfm: null },
     obtain: "", updated: "2026-11-30",
-    history: [{"date": "2026-11", "value": 2200000}, {"date": "2026-11-18", "value": 1890000}, {"date": "2026-11-22", "value": 2000000}, {"date": "2026-11-26", "value": 2200000}, {"date": "2026-11-30", "value": 2200000}],
+    history: [{"date": "2026-11", "value": 2200000}, {"date": "2026-11-18", "value": 1890000}, {"date": "2026-11-22", "value": 2000000}, {"date": "2026-11-26", "value": 2200000}, {"date": "2026-11-30", "value": 2500000}],
     image: "images/super-x32.png",
     video: "CESU-B_G7kY",
     note: "Fighter jet.", noteKo: "전투기.",
