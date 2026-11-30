@@ -34,10 +34,10 @@ window.ITEMS = [
   {
     id: "an-12-spectre", name: "Spectre AN-12", category: "Air",
     aliases: ["AN-12 Spectre", "AN12 Spectre", "AN-12", "AN12"],
-    value: 15000000, demand: null, trend: null, tradeable: true, limited: false, stock: null,
+    value: 12000000, demand: null, trend: null, tradeable: true, limited: false, stock: null,
     stats: { pvp: null, vfm: null, diff: null },
-    obtain: "", updated: "2026-11-28",
-    history: [{"date": "2026-11-28", "value": 15000000}],
+    obtain: "", updated: "2026-11-30",
+    history: [{"date": "2026-11-28", "value": 15000000}, {"date": "2026-11-30", "value": 12000000}],
     image: "",
     note: "", noteKo: "",
   },
