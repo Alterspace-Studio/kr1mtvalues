@@ -466,7 +466,7 @@ window.ITEMS = [
   {
     id: "super-a14", name: "Super A-14", category: "Air",
     aliases: ["Super A14", "A-14", "A14", "A-14 Wolf", "슈퍼 A14"],
-    value: 3900000, demand: 8, trend: null, tradeable: true, limited: true, stock: null,
+    value: 3900000, demand: 4, trend: null, tradeable: true, limited: true, stock: null,
     stats: { pvp: 10, vfm: 4.5},
     obtain: "", updated: "2026-11-29",
     history: [{"date": "2025-10-30", "value": 900000}, {"date": "2026-11", "value": 5000000}, {"date": "2026-11-29", "value": 3900000}],
