@@ -828,10 +828,10 @@ window.ITEMS = [
   {
     id: "super-prey", name: "Super Prey", category: "Air",
     aliases: ["Prey", "프레이"],
-    value: 1100000, demand: 8, trend: null, tradeable: true, limited: true, stock: null,
+    value: 1400000, range: [1400000, 1500000], demand: 8, trend: null, tradeable: true, limited: true, stock: null,
     stats: { pvp: 9, vfm: null },
-    obtain: "", updated: "2026-11-17",
-    history: [{"date": "2026-11", "value": 1100000}],
+    obtain: "", updated: "2026-12-01",
+    history: [{"date": "2026-11", "value": 1100000}, {"date": "2026-12-01", "value": 1500000}],
     image: "images/super-prey.png",
     note: "Aircraft.", noteKo: "항공기.",
   },
