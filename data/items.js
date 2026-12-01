@@ -42,6 +42,16 @@ window.ITEMS = [
     note: "", noteKo: "",
   },
   {
+    id: "le-an-12", name: "LE AN-12", category: "Air",
+    aliases: ["LE AN12", "LE AN-12"],
+    value: 700000, demand: null, trend: null, tradeable: true, limited: null, stock: null,
+    stats: { pvp: null, vfm: null, diff: null },
+    obtain: "", updated: "2026-12-01",
+    history: [{"date": "2026-12-01", "value": 700000}],
+    image: "",
+    note: "", noteKo: "",
+  },
+  {
     id: "le-gold-bismarck", name: "LE Gold Bismarck", category: "Naval",
     aliases: ["Gbis", "Gold Bismarck", "Gold Bismark", "LE1000 Bismarck", "골비스", "골비", "골드 비스마르크"],
     value: 14000000, demand: 8, trend: "up", tradeable: true, limited: true, stock: 1000,
