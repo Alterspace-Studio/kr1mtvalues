@@ -343,10 +343,10 @@ window.ITEMS = [
   {
     id: "crimson-emergency-hauler", name: "Crimson Emergency Hauler", category: "Land",
     aliases: ["Emergency Hauler", "Crimson Hauler", "크림슨", "크림슨 헐러"],
-    value: 280000, demand: 9, trend: "down", tradeable: true, limited: true, stock: null,
+    value: 350000, range: [350000, 400000], demand: 9, trend: "down", tradeable: true, limited: true, stock: null,
     stats: { pvp: 9, vfm: 10 },
-    obtain: "", updated: "2026-11-17",
-    history: [{"date": "2026-11-10", "value": 550000}, {"date": "2026-11-17", "value": 280000}],
+    obtain: "", updated: "2026-12-01",
+    history: [{"date": "2026-11-10", "value": 550000}, {"date": "2026-11-17", "value": 280000}, {"date": "2026-12-01", "value": 400000}],
     image: "images/crimson-emergency-hauler.png",
     note: "", noteKo: "",
   },
