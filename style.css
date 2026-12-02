@@ -88,7 +88,8 @@ input[type=search], select, .trade-input { background: var(--bg); border: 0; box
   background: var(--bg); box-shadow: var(--sh-s); font-size: 14px; color: transparent;
   position: relative;
 }
-.logo::before { content: ""; width: 14px; height: 13px; background: var(--grad); clip-path: polygon(50% 0, 100% 100%, 0 100%); }
+.logo { display: none; }
+.logo::before { content: none; }
 .flag { width: 18px; height: 18px; flex: none; }
 .tabs { display: flex; gap: 8px; }
 .tab {
