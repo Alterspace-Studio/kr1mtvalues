@@ -6887,7 +6887,7 @@ window.ITEMS = [
   {
     id: "top-5-steel-rain", name: "Top 5 Steel Rain", category: "Naval",
     aliases: [],
-    value: null, demand: 4, trend: "stable", tradeable: true, limited: false, stock: null, rarity: "Exotic",
+    value: null, demand: 4, trend: "stable", tradeable: false, limited: false, stock: null, rarity: "Exotic",
     stats: { pvp: null, vfm: null },
     obtain: "", updated: "2026-06-12",
     history: [],
@@ -6907,7 +6907,7 @@ window.ITEMS = [
   {
     id: "top5-an-jeep", name: "Top5 AN Jeep", category: "Land",
     aliases: [],
-    value: null, demand: 10, trend: "stable", tradeable: true, limited: false, stock: null, rarity: "Exotic",
+    value: null, demand: 10, trend: "stable", tradeable: false, limited: false, stock: null, rarity: "Exotic",
     stats: { pvp: null, vfm: null },
     obtain: "", updated: "2026-09-10",
     history: [],
@@ -6917,7 +6917,7 @@ window.ITEMS = [
   {
     id: "top5-mlrs", name: "Top5 MLRS", category: "Land",
     aliases: [],
-    value: null, demand: 7, trend: "stable", tradeable: true, limited: false, stock: null, rarity: "Exotic",
+    value: null, demand: 7, trend: "stable", tradeable: false, limited: false, stock: null, rarity: "Exotic",
     stats: { pvp: null, vfm: null },
     obtain: "", updated: "2026-09-10",
     history: [],
@@ -6927,7 +6927,7 @@ window.ITEMS = [
   {
     id: "top5-overlord", name: "Top5 Overlord", category: "Land",
     aliases: [],
-    value: null, demand: 8, trend: "stable", tradeable: true, limited: false, stock: null, rarity: "Exotic",
+    value: null, demand: 8, trend: "stable", tradeable: false, limited: false, stock: null, rarity: "Exotic",
     stats: { pvp: null, vfm: null },
     obtain: "", updated: "2026-09-10",
     history: [],
