@@ -358,3 +358,65 @@ table.changes tbody tr[data-id]:hover { background: var(--sunk); }
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --s4: #d3a6ff; --s5: #8f7ad6; } }
 .s4 polyline { stroke: var(--s4); } .s4 .s-dot, .s-key.s4 i { fill: var(--s4); background: var(--s4); }
 .s5 polyline { stroke: var(--s5); } .s5 .s-dot, .s-key.s5 i { fill: var(--s5); background: var(--s5); }
+
+
+/* KR1 monochrome theme */
+:root {
+  --bg: #ffffff;
+  --sunk: #f2f2f2;
+  --text: #111111;
+  --muted: #555555;
+  --faint: #888888;
+  --line: rgba(0,0,0,.14);
+  --sh-c: 0,0,0;
+  --grad: linear-gradient(135deg,#333333,#000000);
+  --on-accent: #ffffff;
+  --accent: #111111;
+  --g1: #444444;
+  --g2: #111111;
+  --up: #e53935;
+  --down: #2878d0;
+  --land: #444444; --air: #555555; --naval: #666666; --soldier: #333333;
+  --drone: #777777; --tags: #555555; --other: #888888;
+  color-scheme: light;
+}
+:root[data-theme="dark"] {
+  --bg: #000000;
+  --sunk: #171717;
+  --text: #ffffff;
+  --muted: #bdbdbd;
+  --faint: #888888;
+  --line: rgba(255,255,255,.16);
+  --sh-c: 0,0,0;
+  --grad: linear-gradient(135deg,#dddddd,#ffffff);
+  --on-accent: #000000;
+  --accent: #ffffff;
+  --g1: #bbbbbb;
+  --g2: #ffffff;
+  --up: #ff514b;
+  --down: #4b9bff;
+  --land: #bbbbbb; --air: #cccccc; --naval: #aaaaaa; --soldier: #dddddd;
+  --drone: #999999; --tags: #cccccc; --other: #888888;
+  color-scheme: dark;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #000000; --sunk: #171717; --text: #ffffff; --muted: #bdbdbd;
+    --faint: #888888; --line: rgba(255,255,255,.16); --sh-c: 0,0,0;
+    --grad: linear-gradient(135deg,#dddddd,#ffffff); --on-accent: #000000;
+    --accent: #ffffff; --g1: #bbbbbb; --g2: #ffffff;
+    --up: #ff514b; --down: #4b9bff;
+    --land: #bbbbbb; --air: #cccccc; --naval: #aaaaaa; --soldier: #dddddd;
+    --drone: #999999; --tags: #cccccc; --other: #888888;
+    color-scheme: dark;
+  }
+}
+/* Value chart line, points and peak follow overall direction */
+.chart.up { --chart-trend: var(--up); }
+.chart.down { --chart-trend: var(--down); }
+.chart.stable { --chart-trend: #888888; }
+.chart .c-line { stroke: var(--chart-trend); }
+.chart .c-dot { stroke: var(--chart-trend); }
+.chart .c-dot.last { fill: var(--chart-trend); }
+.chart .c-peak-ring { stroke: var(--chart-trend); }
+.chart .c-val.last { fill: var(--chart-trend); }
