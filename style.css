@@ -151,6 +151,7 @@ select { cursor: pointer; }
 /* 게임 등급 색은 게임 화면과 맞춘다 (포인트 색과는 별개) */
 .tag.le, .tag.rarity { color: #fff; font-weight: 800; box-shadow: none; text-shadow: 0 1px 1px rgba(0, 0, 0, .25); }
 .tag.le { background: linear-gradient(120deg, #e0243a, #1a1214); }
+.tag.le-purple { background: linear-gradient(120deg, #a25bf0, #54218f); }
 .tag.exotic {
   background: linear-gradient(90deg, #ff3b5c, #ff9f1c, #ffd60a, #2ec27e, #1fa2ff, #7b5cff, #ff3bd4, #ff3b5c);
   background-size: 200% 100%; animation: rainbow 4s linear infinite;
