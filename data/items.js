@@ -34,7 +34,7 @@ window.ITEMS = [
   {
     id: "an-12-spectre", name: "Spectre AN-12", category: "Air",
     aliases: ["AN-12 Spectre", "AN12 Spectre", "AN-12", "AN12"],
-    value: 12000000, demand: null, trend: null, tradeable: true, limited: false, stock: null,
+    value: 12000000, demand: null, trend: null, tradeable: true, limited: true, stock: null,
     stats: { pvp: null, vfm: null, diff: null },
     obtain: "", updated: "2026-11-30",
     history: [{"date": "2026-11-28", "value": 15000000}, {"date": "2026-11-30", "value": 12000000}],
@@ -44,7 +44,7 @@ window.ITEMS = [
   {
     id: "le-an-12", name: "LE AN-12", category: "Air",
     aliases: ["LE AN12", "LE AN-12"],
-    value: 700000, demand: null, trend: null, tradeable: true, limited: null, stock: null,
+    value: 700000, demand: null, trend: null, tradeable: true, limited: true, stock: null,
     stats: { pvp: null, vfm: null, diff: null },
     obtain: "", updated: "2026-12-01",
     history: [{"date": "2026-12-01", "value": 700000}],
@@ -175,7 +175,7 @@ window.ITEMS = [
   {
     id: "super-iowa", name: "Super Iowa", category: "Naval",
     aliases: ["SIowa", "Iowa"],
-    value: 2500000, demand: null, trend: null, tradeable: true, limited: false, stock: null,
+    value: 2500000, demand: null, trend: null, tradeable: true, limited: true, stock: null,
     stats: { pvp: null, vfm: null },
     obtain: "", updated: "2026-11-26",
     history: [{"date": "2026-11-18", "value": 1100000}, {"date": "2026-11-25", "value": 1500000}, {"date": "2026-11-26", "value": 2500000}],
