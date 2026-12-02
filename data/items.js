@@ -333,7 +333,7 @@ window.ITEMS = [
   {
     id: "super-mech-walker", name: "Super Mech Walker", category: "Land",
     aliases: ["SMW", "Mech Walker", "슈퍼 메카 워커", "슈메워", "메카워커"],
-    value: 6500000, demand: 7, trend: "down", tradeable: true, limited: true, stock: null,
+    value: 6500000, demand: 4, trend: "down", tradeable: true, limited: true, stock: null,
     stats: { pvp: 7, vfm: 2, diff: 0.5 },
     obtain: "Mech Walker Crate", updated: "2026-12-02",
     history: [{"date": "2026-11", "value": 7000000}, {"date": "2026-11-24", "value": 6800000}, {"date": "2026-11-26", "value": 6700000}, {"date": "2026-12-02", "value": 6500000}],
