@@ -34,7 +34,7 @@ window.ITEMS = [
   {
     id: "an-12-spectre", name: "Spectre AN-12", category: "Air",
     aliases: ["AN-12 Spectre", "AN12 Spectre", "AN-12", "AN12"],
-    value: 12000000, demand: null, trend: null, tradeable: true, limited: true, stock: null,
+    value: 12000000, demand: null, trend: null, tradeable: true, limited: true, limitedStyle: "purple", stock: null,
     stats: { pvp: null, vfm: null, diff: null },
     obtain: "", updated: "2026-11-30",
     history: [{"date": "2026-11-28", "value": 15000000}, {"date": "2026-11-30", "value": 12000000}],
@@ -42,8 +42,8 @@ window.ITEMS = [
     note: "", noteKo: "",
   },
   {
-    id: "le-an-12", name: "LE AN-12", category: "Air",
-    aliases: ["LE AN12", "LE AN-12"],
+    id: "le-an-12", name: "Super AN12", category: "Air",
+    aliases: ["Super AN-12", "Super AN12", "LE AN-12", "LE AN12"],
     value: 700000, demand: null, trend: null, tradeable: true, limited: true, stock: null,
     stats: { pvp: null, vfm: null, diff: null },
     obtain: "", updated: "2026-12-01",
