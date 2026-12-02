@@ -150,7 +150,7 @@ function vfmBar(v) {
 const vfmChip = (v) => v == null ? "" : `<span class="tag vfm-chip" style="--c:${vfmColor(v)}" title="${esc(T().vfm)} ${v}/10">${esc(T().vfmShort)} ${+(+v).toFixed(1)}</span>`;
 function tags(it) {
   return [
-    it.limited ? `<span class="tag le">LE${it.stock ? " · " + fmt(it.stock) : ""}</span>` : "",
+    it.limited ? `<span class="tag le${it.limitedStyle === "purple" ? " le-purple" : ""}">LE${it.stock ? " · " + fmt(it.stock) : ""}</span>` : "",
     it.rarity ? `<span class="tag rarity ${esc(it.rarity.toLowerCase())}">${esc(it.rarity)}</span>` : "",
     "",
     it.sample ? `<span class="tag sample">${T().sample}</span>` : "",
