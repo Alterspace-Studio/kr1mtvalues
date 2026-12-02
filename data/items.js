@@ -77,10 +77,10 @@ window.ITEMS = [
   {
     id: "le-rocket-plane", name: "LE Rocket Plane", category: "Air",
     aliases: ["Rocket Plane", "LERP", "리로플", "로플"],
-    value: 6000000, range: [6000000, "+"], demand: 8, trend: "up", tradeable: true, limited: true, stock: 1000,
+    value: 6000000, range: [6000000, 6500000], demand: 8, trend: "up", tradeable: true, limited: true, stock: 1000,
     stats: { pvp: 10, vfm: 2, diff: 9.5 },
-    obtain: "Rocket Plane Crate", updated: "2026-11-17",
-    history: [{"date": "2025-10-30", "value": 1500000}, {"date": "2025-11", "value": 1000000}, {"date": "2026-08", "value": 3500000}, {"date": "2026-11", "value": 6000000}],
+    obtain: "Rocket Plane Crate", updated: "2026-12-02",
+    history: [{"date": "2025-10-30", "value": 1500000}, {"date": "2025-11", "value": 1000000}, {"date": "2026-08", "value": 3500000}, {"date": "2026-12", "value": 6500000}],
     image: "images/le-rocket-plane.png",
     video: "_DSJCR6TNTg",
     note: "Bomber. Released 2025-02-08.", noteKo: "폭격기. 2025-02-08 출시.",
