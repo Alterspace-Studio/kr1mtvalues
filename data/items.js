@@ -44,10 +44,10 @@ window.ITEMS = [
   {
     id: "le-an-12", name: "Super AN12", category: "Air",
     aliases: ["Super AN-12", "Super AN12", "LE AN-12", "LE AN12"],
-    value: 700000, demand: null, trend: null, tradeable: true, limited: true, stock: null,
+    value: 280000, demand: null, trend: "down", tradeable: true, limited: true, stock: null,
     stats: { pvp: null, vfm: null, diff: null },
-    obtain: "", updated: "2026-12-01",
-    history: [{"date": "2026-12-01", "value": 700000}],
+    obtain: "", updated: "2026-12-02",
+    history: [{"date": "2026-12-01", "value": 700000}, {"date": "2026-12-02", "value": 280000}],
     image: "",
     note: "", noteKo: "",
   },
