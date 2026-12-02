@@ -133,10 +133,10 @@ window.ITEMS = [
   {
     id: "sb-21", name: "Super B21", category: "Air",
     aliases: ["SB-21", "SB21", "B21"],
-    value: 4500000, demand: 8, trend: "up", tradeable: true, limited: true, stock: null,
+    value: 4500000, range: [4500000, 4800000], demand: 8, trend: "up", tradeable: true, limited: true, stock: null,
     stats: { pvp: 7, vfm: null },
-    obtain: "B21 Raider Crate", updated: "2026-11-17",
-    history: [{"date": "2025-10-30", "value": 600000}, {"date": "2026-06", "value": 1900000}, {"date": "2026-11", "value": 4500000}],
+    obtain: "B21 Raider Crate", updated: "2026-12-02",
+    history: [{"date": "2025-10-30", "value": 600000}, {"date": "2026-06", "value": 1900000}, {"date": "2026-12", "value": 4800000}],
     image: "images/sb-21.png",
     note: "Bomber. Released 2025-08-09.", noteKo: "폭격기. 2025-08-09 출시.",
   },
