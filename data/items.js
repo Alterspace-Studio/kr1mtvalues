@@ -6376,10 +6376,10 @@ window.ITEMS = [
   {
     id: "super-kirov-battleship", name: "Super Kirov Battleship", category: "Naval",
     aliases: [],
-    value: 850000, demand: 6, trend: "stable", tradeable: true, limited: true, stock: null,
+    value: 700000, demand: 6, trend: "down", tradeable: true, limited: true, stock: null,
     stats: { pvp: null, vfm: null },
-    obtain: "", updated: "2026-11-15",
-    history: [{"date": "2026-11-15", "value": 850000}],
+    obtain: "", updated: "2026-12-04",
+    history: [{"date": "2026-11-15", "value": 850000}, {"date": "2026-12-04", "value": 700000}],
     image: "images/super-kirov-battleship.png",
     note: "", noteKo: "",
   },
