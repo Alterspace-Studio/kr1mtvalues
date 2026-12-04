@@ -688,10 +688,10 @@ window.ITEMS = [
   {
     id: "hacker-x", name: "Hacker X", category: "Land",
     aliases: ["Hacker", "해커"],
-    value: 500000, demand: 6, trend: null, tradeable: true, limited: true, stock: null,
+    value: 650000, demand: 6, trend: "up", tradeable: true, limited: true, stock: null,
     stats: { pvp: 6, vfm: null },
-    obtain: "", updated: "2026-11-17",
-    history: [{"date": "2026-11", "value": 500000}],
+    obtain: "", updated: "2026-12-04",
+    history: [{"date": "2026-11", "value": 500000}, {"date": "2026-12-04", "value": 650000}],
     image: "images/hacker-x.png",
     note: "Truck.", noteKo: "트럭.",
   },
