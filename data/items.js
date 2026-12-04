@@ -353,10 +353,10 @@ window.ITEMS = [
   {
     id: "cursed-m65", name: "Cursed M65", category: "Land",
     aliases: ["M65", "Cursed", "저주 M65", "커스드"],
-    value: 600000, demand: 5, trend: "down", tradeable: true, limited: true, stock: null,
+    value: 280000, demand: 5, trend: "down", tradeable: true, limited: true, stock: null,
     stats: { pvp: null, vfm: null },
-    obtain: "", updated: "2026-11-17",
-    history: [{"date": "2026-11-03", "value": 2200000}, {"date": "2026-11-17", "value": 600000}],
+    obtain: "", updated: "2026-12-04",
+    history: [{"date": "2026-11-03", "value": 2200000}, {"date": "2026-11-17", "value": 600000}, {"date": "2026-12-04", "value": 280000}],
     image: "images/super-atomic-annie.png",
     video: "S_gYvesuMdY",
     note: "Artillery. Released around 2026-11-03.", noteKo: "포병. 2026-11-03쯤 출시."
