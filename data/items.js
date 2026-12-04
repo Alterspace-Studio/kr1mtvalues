@@ -6416,10 +6416,10 @@ window.ITEMS = [
   {
     id: "super-mig25", name: "Super Mig25", category: "Air",
     aliases: [],
-    value: 205000, demand: 7, trend: "stable", tradeable: true, limited: false, stock: null, rarity: "Exotic",
+    value: 300000, demand: 7, trend: "up", tradeable: true, limited: false, stock: null, rarity: "Exotic",
     stats: { pvp: null, vfm: null },
-    obtain: "", updated: "2026-09-10",
-    history: [{"date": "2026-09-10", "value": 205000}],
+    obtain: "", updated: "2026-12-04",
+    history: [{"date": "2026-09-10", "value": 205000}, {"date": "2026-12-04", "value": 300000}],
     image: "images/super-mig25.png",
     note: "Bomber. Released 2026-07-11.", noteKo: "2026-07-11 출시.",
   },
