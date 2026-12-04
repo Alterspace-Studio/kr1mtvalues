@@ -918,10 +918,10 @@ window.ITEMS = [
   {
     id: "plat-skyhammer", name: "Plat Skyhammer", category: "Air",
     aliases: ["Plat Sky", "Platinum Skyhammer", "Skyhammer", "스카이해머"],
-    value: 600000, demand: 4, trend: null, tradeable: true, limited: true, stock: null,
+    value: 700000, demand: 4, trend: "up", tradeable: true, limited: true, stock: null,
     stats: { pvp: 6, vfm: null },
-    obtain: "", updated: "2026-11-17",
-    history: [{"date": "2026-11", "value": 600000}],
+    obtain: "", updated: "2026-12-04",
+    history: [{"date": "2026-11", "value": 600000}, {"date": "2026-12-04", "value": 700000}],
     image: "images/plat-skyhammer.png",
     note: "Tiltrotor.", noteKo: "틸트로터기.",
   },
