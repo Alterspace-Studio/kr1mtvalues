@@ -2533,10 +2533,10 @@ window.ITEMS = [
   {
     id: "doomsday-truck", name: "Doomsday Truck", category: "Land",
     aliases: [],
-    value: 250000, demand: 5, trend: "stable", tradeable: true, limited: false, stock: null, rarity: "Exotic",
+    value: 200000, demand: 5, trend: "down", tradeable: true, limited: false, stock: null, rarity: "Exotic",
     stats: { pvp: null, vfm: null },
-    obtain: "", updated: "2026-11-15",
-    history: [{"date": "2026-11", "value": 60000}, {"date": "2026-11-15", "value": 250000}],
+    obtain: "", updated: "2026-12-04",
+    history: [{"date": "2026-11", "value": 60000}, {"date": "2026-11-15", "value": 250000}, {"date": "2026-12-04", "value": 200000}],
     starHistory: {"fresh": [{"date": "2026-11-15", "value": 190000}]},
     image: "images/doomsday-truck.png",
     note: "", noteKo: "",
