@@ -7566,4 +7566,15 @@ window.ITEMS = [
     image: "",
     note: "", noteKo: "",
   },
+  {
+    id: "a12", name: "A12", category: "Air",
+    aliases: [],
+    value: 850000, range: [850000, 950000], demand: null, trend: null, tradeable: true, limited: false, stock: null,
+    stats: { pvp: null, vfm: null },
+    obtain: "", updated: "2026-12-07",
+    history: [{"date": "2026-12-07", "value": 950000}],
+    image: "",
+    note: "", noteKo: "",
+  },
+
 ];
