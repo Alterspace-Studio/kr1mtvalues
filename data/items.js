@@ -578,10 +578,10 @@ window.ITEMS = [
   {
     id: "le-a10", name: "LE A-10", category: "Air",
     aliases: ["A-10", "A10", "LE A10", "리에이텐"],
-    value: 3000000, range: [3000000, 3500000], demand: 6, trend: null, tradeable: true, limited: true, stock: null,
+    value: 3700000, range: [3700000, 3700000], demand: 6, trend: "up", tradeable: true, limited: true, stock: null,
     stats: { pvp: 6, vfm: null },
-    obtain: "", updated: "2026-11-17",
-    history: [{"date": "2025-10-30", "value": 550000}, {"date": "2026-11", "value": 3500000}],
+    obtain: "", updated: "2026-12-09",
+    history: [{"date": "2025-10-30", "value": 550000}, {"date": "2026-11", "value": 3500000}, {"date": "2026-12-09", "value": 3700000}],
     image: "images/le-a10.png",
     note: "Attack aircraft.", noteKo: "공격기.",
   },
