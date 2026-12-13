@@ -27,7 +27,7 @@
 window.SITE = {
   title: "KR1 Military Tycoon Values",
   valueUnit: "Gems",
-  lastUpdated: "2026-11-20",
+  lastUpdated: "2026-12-13",
 };
 
 window.ITEMS = [
@@ -7593,6 +7593,16 @@ window.ITEMS = [
     stats: { pvp: null, vfm: null, diff: null },
     obtain: "", updated: "2026-12-13",
     history: [{"date": "2026-12-13", "value": 600000}],
+    image: "",
+    note: "", noteKo: "",
+  },
+  {
+    id: "sb12", name: "SB12", category: "Air",
+    aliases: ["SB-12"],
+    value: 6800000, range: [6800000, 7000000], demand: null, trend: null, tradeable: true, limited: null, stock: null,
+    stats: { pvp: null, vfm: null, diff: null },
+    obtain: "", updated: "2026-12-13",
+    history: [{"date": "2026-12-13", "value": 6800000}],
     image: "",
     note: "", noteKo: "",
   },
