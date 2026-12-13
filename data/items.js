@@ -6374,6 +6374,16 @@ window.ITEMS = [
     note: "", noteKo: "",
   },
   {
+    id: "super-power-battleship", name: "Super Power Battleship", category: "Naval",
+    aliases: [],
+    value: 1100000, demand: null, trend: null, tradeable: true, limited: false, stock: null,
+    stats: { pvp: null, vfm: null },
+    obtain: "", updated: "2026-12-13",
+    history: [{"date": "2026-12-13", "value": 1100000}],
+    image: "",
+    note: "", noteKo: "",
+  },
+  {
     id: "super-kirov-battleship", name: "Super Kirov Battleship", category: "Naval",
     aliases: [],
     value: 700000, demand: 6, trend: "down", tradeable: true, limited: true, stock: null,
