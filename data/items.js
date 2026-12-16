@@ -38,7 +38,7 @@ window.ITEMS = [
     stats: { pvp: null, vfm: null, diff: null },
     obtain: "", updated: "2026-12-13",
     history: [{"date": "2026-11-28", "value": 15000000}, {"date": "2026-11-30", "value": 12000000}, {"date": "2026-12-02", "value": 9900000}, {"date": "2026-12-13", "value": 7800000}],
-    image: "",
+    image: "images/spectre-an12.webp",
     note: "", noteKo: "",
   },
   {
@@ -48,7 +48,7 @@ window.ITEMS = [
     stats: { pvp: null, vfm: null, diff: null },
     obtain: "", updated: "2026-12-02",
     history: [{"date": "2026-12-01", "value": 700000}, {"date": "2026-12-02", "value": 280000}],
-    image: "",
+    image: "images/super-an12.webp",
     note: "", noteKo: "",
   },
   {
@@ -179,7 +179,7 @@ window.ITEMS = [
     stats: { pvp: null, vfm: null },
     obtain: "", updated: "2026-12-13",
     history: [{"date": "2026-11-18", "value": 1100000}, {"date": "2026-11-25", "value": 1500000}, {"date": "2026-11-26", "value": 2500000}, {"date": "2026-12-13", "value": 1000000}],
-    image: "",
+    image: "images/super-iowa.webp",
     note: "Battleship.", noteKo: "전함.",
   },
   {
@@ -1022,7 +1022,7 @@ window.ITEMS = [
     stats: { pvp: null, vfm: null },
     obtain: "", updated: "2026-11-26",
     history: [{"date": "2026-11-14", "value": 2000000}, {"date": "2026-11-17", "value": 1100000}, {"date": "2026-11-26", "value": 900000}],
-    image: "",
+    image: "images/le-pounce-mech.webp",
     note: "Mech. New limited item.", noteKo: "메카. 새 한정판.",
   },
   {
@@ -7583,7 +7583,7 @@ window.ITEMS = [
     stats: { pvp: null, vfm: null },
     obtain: "", updated: "2026-12-13",
     history: [{"date": "2026-11-22", "value": 1400000}, {"date": "2026-11-23", "value": 960000}, {"date": "2026-12-13", "value": 400000}],
-    image: "",
+    image: "images/super-x15.webp",
     note: "", noteKo: "",
   },
   {
