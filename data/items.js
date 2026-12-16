@@ -5210,6 +5210,16 @@ window.ITEMS = [
     note: "", noteKo: "",
   },
   {
+    id: "railgun-x-destroyer", name: "Railgun X Destroyer", category: "Naval",
+    aliases: ["RGX"],
+    value: 1000000, range: [1000000, 1100000], demand: null, trend: null, tradeable: true, limited: null, stock: null,
+    stats: { pvp: null, vfm: null },
+    obtain: "", updated: "2026-12-16",
+    history: [{"date": "2026-12-16", "value": 1000000}],
+    image: "",
+    note: "Warship.", noteKo: "전함.",
+  },
+  {
     id: "railgun-destroyer", name: "Railgun Destroyer", category: "Naval",
     aliases: [],
     value: 15000, demand: 6, trend: "stable", tradeable: true, limited: false, stock: null, rarity: "Legendary",
