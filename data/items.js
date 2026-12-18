@@ -6394,6 +6394,16 @@ window.ITEMS = [
     note: "", noteKo: "",
   },
   {
+    id: "ciws-drone", name: "CIWS Drone", category: "Air",
+    aliases: [],
+    value: 150000, demand: null, trend: null, tradeable: true, limited: null, stock: null,
+    stats: { pvp: null, vfm: null },
+    obtain: "", updated: "2026-12-18",
+    history: [{"date": "2026-12-18", "value": 150000}],
+    image: "",
+    note: "Drone.", noteKo: "드론.",
+  },
+  {
     id: "super-kirov-battleship", name: "Super Kirov Battleship", category: "Naval",
     aliases: ["슈퍼 키로브", "슈퍼 키로프", "Super Kirov"],
     value: 1000000, demand: 6, trend: "up", tradeable: true, limited: true, stock: null,
