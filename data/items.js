@@ -6404,6 +6404,16 @@ window.ITEMS = [
     note: "Drone.", noteKo: "드론.",
   },
   {
+    id: "d-03", name: "D-03", category: "Land",
+    aliases: ["D03"],
+    value: 90000, demand: null, trend: null, tradeable: true, limited: false, stock: null, rarity: "Exotic",
+    stats: { pvp: null, vfm: null },
+    obtain: "", updated: "2026-12-18",
+    history: [{"date": "2026-12-18", "value": 90000}],
+    image: "",
+    note: "", noteKo: "",
+  },
+  {
     id: "super-d-03", name: "Super D-03", category: "Land",
     aliases: ["SD03", "SD-03"],
     value: 3400000, demand: null, trend: null, tradeable: true, limited: null, stock: null,
