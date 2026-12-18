@@ -7647,4 +7647,15 @@ window.ITEMS = [
     note: "", noteKo: "",
   },
 
+  {
+    id: "elite-stalker", name: "Elite Stalker", category: "Air",
+    aliases: [],
+    value: 55000, demand: null, trend: null, tradeable: true, limited: false, stock: null, rarity: "Exotic",
+    stats: { pvp: null, vfm: null, diff: null },
+    obtain: "", updated: "2026-12-18",
+    history: [{"date": "2026-12-18", "value": 55000}],
+    image: "",
+    note: "", noteKo: "",
+  },
+
 ];
