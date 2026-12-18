@@ -6394,7 +6394,7 @@ window.ITEMS = [
     note: "", noteKo: "",
   },
   {
-    id: "ciws-drone", name: "CIWS Drone", category: "Air",
+    id: "ciws-drone", name: "CIWS Drone", category: "Drone",
     aliases: [],
     value: 150000, demand: null, trend: null, tradeable: true, limited: null, stock: null,
     stats: { pvp: null, vfm: null },
