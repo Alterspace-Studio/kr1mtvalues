@@ -52,14 +52,14 @@ const STR = {
   en: {
     tabValues: "Values", tabCompare: "Compare", tabTrade: "Trade Calc", tabChanges: "Changes", chSearch: "Search changes...", chDate: "Date", chItem: "Item", chFrom: "Before", chTo: "After", chDiff: "Change", chFirst: "Listed", chCount: (n) => `${n} changes`, allChanges: "All changes", updated: "Updated",
     search: "Search vehicles, soldiers, drones…",
-    sortValueDesc: "Value ↓", sortValueAsc: "Value ↑", sortDemand: "Demand ↓", sortVfm: "Value for money ↓", sortName: "Name A–Z",
+    sortValueDesc: "Value ↓", sortValueAsc: "Value ↑", sortDemand: "Demand ↓", sortVfm: "Investment score ↓", sortName: "Name A–Z",
     onlyTradeable: "Tradeable only", onlyLimited: "Limited only",
     items: (n) => `${n} item${n === 1 ? "" : "s"}`, noMatch: "No items match.",
     cat: { All: "All", Land: "Land", Air: "Air", Naval: "Naval", Soldier: "Soldier", Drone: "Drone", Tags: "Tags", Other: "Other" },
     trend: { up: "Rising", down: "Falling", stable: "Stable", unstable: "Unstable", hyped: "Overhyped" },
     untradeable: "Untradeable", sample: "Sample",
     value: "Value (Gems)", demand: "Demand", trendL: "Trend", obtain: "Obtain", fresh: "Fresh",
-    vfm: "Value for money", vfmShort: "VFM",
+    vfm: "Investment score", vfmShort: "Investment",
     history: "Value history", starHist: (l) => `${l} value history`, starNone: "No records yet", showcase: "Showcase", lastChanged: "Last changed", lastChange: "Last change", close: "Close",
     pick: "— pick —", pickHint: "Pick items to compare.",
     youGive: "You give", youGet: "You get", addItem: "Search item name or alias…", add: "Add", total: "Total",
@@ -71,14 +71,14 @@ const STR = {
   ko: {
     tabValues: "가치", tabCompare: "비교", tabTrade: "거래 계산", tabChanges: "변경 기록", chSearch: "아이템 이름으로 찾기...", chDate: "날짜", chItem: "아이템", chFrom: "이전", chTo: "이후", chDiff: "변동", chFirst: "등록", chCount: (n) => `기록 ${n}개`, allChanges: "전체 수정 기록", updated: "업데이트",
     search: "탈것·병사·드론 검색…",
-    sortValueDesc: "가치 높은 순", sortValueAsc: "가치 낮은 순", sortDemand: "수요 높은 순", sortVfm: "가성비 높은 순", sortName: "이름 순",
+    sortValueDesc: "가치 높은 순", sortValueAsc: "가치 낮은 순", sortDemand: "수요 높은 순", sortVfm: "투자 점수 높은 순", sortName: "이름 순",
     onlyTradeable: "거래 가능만", onlyLimited: "한정판만",
     items: (n) => `${n}개`, noMatch: "맞는 항목이 없어요.",
     cat: { All: "전체", Land: "지상", Air: "항공", Naval: "해군", Soldier: "병사", Drone: "드론", Tags: "태그", Other: "기타" },
     trend: { up: "오름", down: "내림", stable: "유지", unstable: "불안정", hyped: "과열" },
     untradeable: "거래 불가", sample: "예시",
     value: "가치 (젬)", demand: "수요", trendL: "추세", obtain: "얻는 법", fresh: "Fresh (0성)",
-    vfm: "가성비", vfmShort: "가성비",
+    vfm: "투자 점수", vfmShort: "투자",
     history: "가치 변화", starHist: (l) => `${l} 가치 변화`, starNone: "아직 기록이 없어요", showcase: "쇼케이스", lastChanged: "마지막 수정", lastChange: "최근 변동", close: "닫기",
     pick: "— 선택 —", pickHint: "비교할 항목을 고르세요.",
     youGive: "내가 주는 것", youGet: "내가 받는 것", addItem: "아이템 이름 또는 별칭 검색…", add: "추가", total: "합계",
@@ -135,18 +135,18 @@ function pips(n, max, title) {
   return `<span class="pips" title="${esc(title)}">${Array.from({ length: max }, (_, i) => `<i class="${i < on ? "on" : ""}"></i>`).join("")}</span>`;
 }
 const demandBar = (d) => pips((d ?? 0) / 2, 5, `${T().demand} ${d ?? "—"}/10`);
-// 가성비 색: 낮으면 빨강 → 중간 노랑 → 높으면 초록
+// 투자 점수 색: 낮으면 빨강 → 중간 노랑 → 높으면 초록
 function vfmColor(v) {
   const f = Math.max(0, Math.min(10, v)) / 10, stops = [[229, 56, 59], [242, 184, 30], [34, 168, 80]];
   const [p0, p1, t] = f < .5 ? [stops[0], stops[1], f * 2] : [stops[1], stops[2], (f - .5) * 2];
   return `rgb(${p0.map((c, k) => Math.round(c + (p1[k] - c) * t)).join(" ")})`;
 }
-// 가성비 막대 (0~10): 숫자 + 색 막대
+// 투자 점수 막대 (0~10): 숫자 + 색 막대
 function vfmBar(v) {
   if (v == null) return `<span class="muted">—</span>`;
   return `<div class="vfm" style="--c:${vfmColor(v)}"><b>${+(+v).toFixed(1)}</b><small>/10</small><i><s style="width:${Math.max(0, Math.min(10, v)) * 10}%"></s></i></div>`;
 }
-// 카드용 작은 가성비 표시
+// 카드용 작은 투자 점수 표시
 const vfmChip = (v) => v == null ? "" : `<span class="tag vfm-chip" style="--c:${vfmColor(v)}" title="${esc(T().vfm)} ${v}/10">${esc(T().vfmShort)} ${+(+v).toFixed(1)}</span>`;
 function tags(it) {
   return [
