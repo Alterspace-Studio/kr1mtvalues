@@ -998,10 +998,10 @@ window.ITEMS = [
   {
     id: "super-doomsday-truck", name: "Super Doomsday Truck", category: "Land",
     aliases: ["S Doomsday", "Super Doomsday", "Doomsday", "Doomsday Truck", "둠스데이"],
-    value: 3500000, range: [3500000, 4000000], demand: 4, trend: "up", tradeable: true, limited: true, stock: null,
+    value: 3000000, range: [3000000, 3500000], demand: 4, trend: "down", tradeable: true, limited: true, stock: null,
     stats: { pvp: 6, vfm: null },
-    obtain: "", updated: "2026-11-30",
-    history: [{"date": "2026-11-10", "value": 6000000}, {"date": "2026-11-14", "value": 2000000}, {"date": "2026-11-17", "value": 3500000}, {"date": "2026-11-21", "value": 2800000}, {"date": "2026-11-22", "value": 3000000}, {"date": "2026-11-25", "value": 3500000}, {"date": "2026-11-30", "value": 4000000}],
+    obtain: "", updated: "2026-12-22",
+    history: [{"date": "2026-11-10", "value": 6000000}, {"date": "2026-11-14", "value": 2000000}, {"date": "2026-11-17", "value": 3500000}, {"date": "2026-11-21", "value": 2800000}, {"date": "2026-11-22", "value": 3000000}, {"date": "2026-11-25", "value": 3500000}, {"date": "2026-11-30", "value": 4000000}, {"date": "2026-12-22", "value": 3000000}],
     image: "images/super-doomsday-truck.png",
     note: "Missile launcher truck.", noteKo: "미사일 발사 트럭.",
   },
