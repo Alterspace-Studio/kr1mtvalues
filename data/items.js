@@ -5211,13 +5211,13 @@ window.ITEMS = [
   },
   {
     id: "railgun-x-destroyer", name: "Railgun X Destroyer", category: "Naval",
-    aliases: ["RGX"],
-    value: 1000000, range: [1000000, 1100000], demand: null, trend: null, tradeable: true, limited: null, stock: null,
+    aliases: ["RGX", "Railgun-X Destroyer"],
+    value: 1000000, range: [1000000, 1100000], demand: 5, trend: "up", tradeable: true, limited: true, stock: null,
     stats: { pvp: null, vfm: null },
-    obtain: "", updated: "2026-12-16",
-    history: [{"date": "2026-12-16", "value": 1000000}],
-    image: "",
-    note: "Warship.", noteKo: "전함.",
+    obtain: "", updated: "2026-12-22",
+    history: [{"date": "2026-10-06", "value": 600000}, {"date": "2026-12-16", "value": 1000000}, {"date": "2026-12-22", "value": 1000000}],
+    image: "images/railgun-x-destroyer.png",
+    note: "Warship. Released 2026-01-10.", noteKo: "2026-01-10 출시.",
   },
   {
     id: "railgun-destroyer", name: "Railgun Destroyer", category: "Naval",
@@ -5250,16 +5250,7 @@ window.ITEMS = [
     video: "_37IQjArleg",
     note: "Tank. Released 2024-05-04.", noteKo: "2024-05-04 출시.",
   },
-  {
-    id: "railgun-x-destroyer", name: "Railgun-X Destroyer", category: "Naval",
-    aliases: [],
-    value: 600000, demand: 5, trend: "down", tradeable: true, limited: true, stock: null,
-    stats: { pvp: null, vfm: null },
-    obtain: "", updated: "2026-10-06",
-    history: [{"date": "2026-10-06", "value": 600000}],
-    image: "images/railgun-x-destroyer.png",
-    note: "Warship. Released 2026-01-10.", noteKo: "2026-01-10 출시.",
-  },
+
   {
     id: "rainbow-darkstar", name: "Rainbow Darkstar", category: "Air",
     aliases: [],
