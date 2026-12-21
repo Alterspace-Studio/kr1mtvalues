@@ -678,10 +678,10 @@ window.ITEMS = [
   {
     id: "boss-annihilator", name: "BOSS Annihilator", category: "Land",
     aliases: ["Boss Annihilator", "Annihilator", "어나힐레이터"],
-    value: 250000, demand: 6, trend: null, tradeable: true, limited: false, stock: null, rarity: "Exotic",
+    value: 700000, demand: 6, trend: "up", tradeable: true, limited: false, stock: null, rarity: "Exotic",
     stats: { pvp: null, vfm: null },
-    obtain: "", updated: "2026-11-17",
-    history: [{"date": "2025-10-30", "value": 130000}, {"date": "2026-11", "value": 250000}],
+    obtain: "", updated: "2026-12-22",
+    history: [{"date": "2025-10-30", "value": 130000}, {"date": "2026-11", "value": 250000}, {"date": "2026-12-22", "value": 700000}],
     image: "images/boss-annihilator.png",
     note: "Tank.", noteKo: "전차.",
   },
