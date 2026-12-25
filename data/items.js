@@ -302,10 +302,10 @@ window.ITEMS = [
   {
     id: "infinity-car-x", name: "Infinity Car X", category: "Land",
     aliases: ["Infinity Car", "인피니티 카", "인카"],
-    value: 650000, demand: 6, trend: "up", tradeable: true, limited: true, stock: null,
+    value: 850000, range: [750000, 850000], demand: 6, trend: "up", tradeable: true, limited: true, stock: null,
     stats: { pvp: 8, vfm: null },
-    obtain: "", updated: "2026-12-04",
-    history: [{"date": "2026-11", "value": 550000}, {"date": "2026-12-04", "value": 650000}],
+    obtain: "", updated: "2026-12-26",
+    history: [{"date": "2026-11", "value": 550000}, {"date": "2026-12-04", "value": 650000}, {"date": "2026-12-26", "value": 850000}],
     image: "images/infinity-car-x.png",
     note: "", noteKo: "",
   },
