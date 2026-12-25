@@ -4000,10 +4000,10 @@ window.ITEMS = [
   {
     id: "leonardo", name: "Leonardo", category: "Air",
     aliases: [],
-    value: 300000, demand: 7, trend: "stable", tradeable: true, limited: false, stock: null, rarity: "Exotic",
+    value: 500000, demand: 7, trend: "stable", tradeable: true, limited: false, stock: null, rarity: "Exotic",
     stats: { pvp: null, vfm: null },
-    obtain: "", updated: "2026-10-19",
-    history: [{"date": "2026-10-19", "value": 300000}],
+    obtain: "", updated: "2026-12-25",
+    history: [{"date": "2026-10-19", "value": 300000}, {"date": "2026-12-25", "value": 500000}],
     image: "images/leonardo.png",
     note: "Helicopter. Released 2026-02-21.", noteKo: "2026-02-21 출시.",
   },
