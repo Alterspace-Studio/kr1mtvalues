@@ -768,10 +768,10 @@ window.ITEMS = [
   {
     id: "limited-patriot", name: "Limited Patriot", category: "Land",
     aliases: ["Patriot", "패트리어트"],
-    value: 320000, demand: 5, trend: null, tradeable: true, limited: true, stock: null,
+    value: 650000, range: [550000, 650000], demand: 5, trend: null, tradeable: true, limited: true, stock: null,
     stats: { pvp: 6, vfm: null },
-    obtain: "", updated: "2026-11-17",
-    history: [{"date": "2025-10-30", "value": 4000}, {"date": "2026-11", "value": 320000}],
+    obtain: "", updated: "2026-12-26",
+    history: [{"date": "2025-10-30", "value": 4000}, {"date": "2026-11", "value": 320000}, {"date": "2026-12-26", "value": 650000}],
     image: "images/limited-patriot.png",
     note: "", noteKo: "",
   },
