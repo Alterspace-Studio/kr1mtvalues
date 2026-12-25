@@ -7649,4 +7649,14 @@ window.ITEMS = [
     note: "", noteKo: "",
   },
 
+  {
+    id: "x36", name: "X36", category: "Air",
+    aliases: ["X-36"],
+    value: 140000, demand: null, trend: null, tradeable: true, limited: false, stock: null, rarity: "Exotic",
+    stats: { pvp: null, vfm: null, diff: null },
+    obtain: "", updated: "2026-12-25",
+    history: [{"date": "2026-12-25", "value": 140000}],
+    image: "",
+    note: "", noteKo: "",
+  },
 ];
