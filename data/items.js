@@ -7662,10 +7662,10 @@ window.ITEMS = [
   {
     id: "super-cl-1201", name: "Super CL-1201", category: "Air",
     aliases: ["CL-1201"],
-    value: 2000000, demand: null, trend: null, tradeable: true, limited: false, stock: null,
+    value: 1600000, demand: null, trend: null, tradeable: true, limited: false, stock: null,
     stats: { pvp: null, vfm: null, diff: null },
-    obtain: "", updated: "2026-12-25",
-    history: [{"date": "2026-12-25", "value": 2000000}],
+    obtain: "", updated: "2026-12-27",
+    history: [{"date": "2026-12-25", "value": 2000000}, {"date": "2026-12-27", "value": 1600000}],
     image: "",
     note: "", noteKo: "",
   },
