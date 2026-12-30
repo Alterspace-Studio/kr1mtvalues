@@ -7652,10 +7652,10 @@ window.ITEMS = [
   {
     id: "x36", name: "X36", category: "Air",
     aliases: ["X-36"],
-    value: 140000, demand: null, trend: null, tradeable: true, limited: false, stock: null, rarity: "Exotic",
+    value: 40000, range: [40000, 50000], demand: null, trend: "down", tradeable: true, limited: false, stock: null, rarity: "Exotic",
     stats: { pvp: null, vfm: null, diff: null },
-    obtain: "", updated: "2026-12-25",
-    history: [{"date": "2026-12-25", "value": 140000}],
+    obtain: "", updated: "2026-12-30",
+    history: [{"date": "2026-12-25", "value": 140000}, {"date": "2026-12-30", "value": 50000}],
     image: "",
     note: "", noteKo: "",
   },
