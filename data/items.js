@@ -6317,10 +6317,10 @@ window.ITEMS = [
   {
     id: "super-ghost-bird", name: "Super Ghost Bird", category: "Air",
     aliases: [],
-    value: 750000, demand: 6, trend: "stable", tradeable: true, limited: true, stock: null,
+    value: 1100000, range: [1100000, 1300000], demand: 6, trend: "up", tradeable: true, limited: true, stock: null,
     stats: { pvp: null, vfm: null },
-    obtain: "", updated: "2026-11-26",
-    history: [{"date": "2026-11-26", "value": 750000}],
+    obtain: "", updated: "2026-12-31",
+    history: [{"date": "2026-11-26", "value": 750000}, {"date": "2026-12-31", "value": 1300000}],
     image: "images/super-ghost-bird.png",
     note: "", noteKo: "",
   },
