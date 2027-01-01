@@ -323,10 +323,10 @@ window.ITEMS = [
   {
     id: "f117-x", name: "F117 X", category: "Air",
     aliases: ["F-117 X", "F117X", "F-117X", "F117", "나이트호크"],
-    value: 2500000, demand: 6, trend: "up", tradeable: true, limited: true, stock: null,
+    value: 2000000, range: [2000000, 2300000], demand: 6, trend: "down", tradeable: true, limited: true, stock: null,
     stats: { pvp: 9, vfm: null },
-    obtain: "", updated: "2026-12-13",
-    history: [{"date": "2026-11", "value": 1300000}, {"date": "2026-11-26", "value": 1700000}, {"date": "2026-12-13", "value": 2500000}],
+    obtain: "", updated: "2027-01-02",
+    history: [{"date": "2026-11", "value": 1300000}, {"date": "2026-11-26", "value": 1700000}, {"date": "2026-12-13", "value": 2500000}, {"date": "2027-01-02", "value": 2300000}],
     image: "images/f117-x.png",
     note: "Stealth jet.", noteKo: "스텔스기.",
   },
