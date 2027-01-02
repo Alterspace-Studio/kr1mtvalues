@@ -12597,10 +12597,10 @@ window.ITEMS = [
   {
     id: "super-t-14", name: "Super T-14", category: "Land",
     aliases: [],
-    value: 125000, demand: 6, trend: "down", tradeable: true, limited: false, stock: null, rarity: "Exotic",
+    value: 90000, range: [90000, "+"], demand: 6, trend: "down", tradeable: true, limited: false, stock: null, rarity: "Exotic",
     stats: { pvp: null, vfm: null },
-    obtain: "", updated: "2026-09-17",
-    history: [{"date": "2026-09-17", "value": 125000}],
+    obtain: "", updated: "2027-01-02",
+    history: [{"date": "2026-09-17", "value": 125000}, {"date": "2027-01-02", "value": 90000}],
     image: "images/super-t-14.png",
     note: "", noteKo: "",
   },
