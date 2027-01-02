@@ -6936,9 +6936,9 @@ window.ITEMS = [
   {
       id: "top3-shrike", name: "Top3 Shrike", category: "Air",
       aliases: [],
-      value: null, demand: 10, trend: "stable", tradeable: true, limited: false, stock: null, rarity: "Exotic",
+      value: null, demand: 10, trend: "stable", tradeable: false, limited: false, stock: null, rarity: "Exotic",
       stats: { pvp: null, vfm: null },
-      obtain: "", updated: "2026-09-10",
+      obtain: "", updated: "2027-01-02",
       history: [],
       image: "images/top3-shrike.png",
       note: "Sky Fortress. Released 2025-11-14.", noteKo: "2025-11-14 출시.",
