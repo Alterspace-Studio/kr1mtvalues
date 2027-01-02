@@ -247,10 +247,10 @@ window.ITEMS = [
   {
     id: "f35-billion", name: "F-35 Billion", category: "Air",
     aliases: ["F35B", "F35 Billion", "F-35", "F35", "빌리언", "F35 빌리언"],
-    value: 49000, demand: 6, trend: null, tradeable: true, limited: false, stock: null, rarity: "Exotic",
+    value: 60000, demand: 6, trend: "up", tradeable: true, limited: false, stock: null, rarity: "Exotic",
     stats: { pvp: 8, vfm: 10 },
-    obtain: "", updated: "2026-11-24",
-    history: [{"date": "2026-11", "value": 49000}],
+    obtain: "", updated: "2027-01-02",
+    history: [{"date": "2026-11", "value": 49000}, {"date": "2027-01-02", "value": 60000}],
     starHistory: {"5": [{"date": "2026-11-24", "value": 250000}]},
     image: "images/f35-billion.png",
     note: "Fighter jet.", noteKo: "전투기.",
