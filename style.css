@@ -423,3 +423,64 @@ table.changes tbody tr[data-id]:hover { background: var(--sunk); }
 .chart .c-dot.last { fill: var(--chart-trend); }
 .chart .c-peak-ring { stroke: var(--chart-trend); }
 .chart .c-val.last { fill: var(--chart-trend); }
+
+
+/* ---------- 전체 UI 플랫 디자인 통일 ---------- */
+:root {
+  --pill: 3px;
+  --r-card: 4px;
+  --r-box: 4px;
+  --r-sm: 3px;
+  --radius: 4px;
+  --sh-s: none;
+  --sh-m: none;
+  --sh-l: none;
+  --sh-in: none;
+  --sh-press: none;
+}
+.raised, .card, .side, table, dialog, .verdict, .chip, .lang, .theme-btn, .tab, .close,
+input[type=search], select, .trade-input {
+  box-shadow: none;
+  border-radius: 4px;
+}
+.card, .side, .verdict, table, dialog {
+  border: 1px solid var(--line);
+}
+.card { padding: 12px; }
+.card:hover { border-color: var(--muted); box-shadow: none; transform: none; }
+.card:active { box-shadow: none; }
+.thumb, .kv > div, .chart, .star-one, .star-empty, .trade-list li,
+.trade-suggestions, .trade-suggestion img, .ch-ic {
+  border-radius: 3px;
+  box-shadow: none;
+}
+.thumb { border: 1px solid var(--line); }
+.tag, .star-tag, .verdict, .btn, .trade-list button, .close {
+  border-radius: 3px;
+  box-shadow: none;
+}
+.tag { background: var(--sunk); }
+.tag.le, .tag.le-purple, .tag.exotic, .tag.legendary, .tag.epic, .tag.rare, .tag.uncommon, .tag.common {
+  border-radius: 2px;
+}
+.btn {
+  background: var(--text);
+  color: var(--bg);
+}
+.btn:hover, .btn:active { box-shadow: none; opacity: .85; }
+.lang, .theme-btn, .close, .trade-list button {
+  border: 1px solid var(--line);
+}
+.lang:hover, .theme-btn:hover, .close:hover,
+.lang:active, .theme-btn:active, .close:active,
+.trade-list button:active { box-shadow: none; }
+.trade-list li { border: 1px solid var(--line); }
+.trade-suggestions { border-radius: 3px; box-shadow: none; }
+.trade-suggestion { border-radius: 2px; }
+.kv > div { border: 1px solid var(--line); background: transparent; }
+.vfm i { border-radius: 2px; box-shadow: none; background: var(--sunk); }
+.vfm i s, .bar { border-radius: 0; }
+table { border-collapse: collapse; border-spacing: 0; }
+th, td { border-radius: 0; }
+.empty { border-radius: 3px; box-shadow: none; border: 1px solid var(--line); }
+.video { border-radius: 3px; box-shadow: none; }
