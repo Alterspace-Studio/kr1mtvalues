@@ -80,7 +80,7 @@ window.ITEMS = [
       value: 5500000, range: [5500000, 6000000], demand: 8, trend: "down", tradeable: true, limited: true, stock: 1000,
       stats: { pvp: 10, vfm: 2, diff: 9.5 },
       obtain: "Rocket Plane Crate", updated: "2027-01-01",
-      history: [{"date": "2025-10-30", "value": 1500000}, {"date": "2025-11", "value": 1000000}, {"date": "2026-08", "value": 3500000}, {"date": "2026-12", "value": 6500000}, {"date": "2026-12-13", "value": 7000000}, {"date": "2027-01-01", "value": 6000000}],
+      history: [{"date": "2025-10-30", "value": 1500000}, {"date": "2025-11", "value": 1000000}, {"date": "2026-08", "value": 3500000}, {"date": "2026-12", "value": 6500000}, {"date": "2026-12-13", "value": 7000000}, {"date": "2026-12-30", "value": 10000000}, {"date": "2027-01-01", "value": 6000000}],
       image: "images/le-rocket-plane.png",
       video: "_DSJCR6TNTg",
       note: "Bomber. Released 2025-02-08.", noteKo: "폭격기. 2025-02-08 출시.",
