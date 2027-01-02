@@ -2744,10 +2744,10 @@ window.ITEMS = [
   {
     id: "emergency-hauler", name: "Emergency Hauler", category: "Land",
     aliases: [],
-    value: null, demand: 6, trend: "stable", tradeable: true, limited: true, stock: null,
+    value: 50000, demand: 6, trend: "stable", tradeable: true, limited: true, stock: null,
     stats: { pvp: null, vfm: null },
-    obtain: "", updated: "2026-11-01",
-    history: [],
+    obtain: "", updated: "2027-01-02",
+    history: [{"date": "2027-01-02", "value": 50000}],
     image: "images/emergency-hauler.png",
     note: "", noteKo: "",
   },
