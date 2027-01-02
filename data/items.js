@@ -15356,4 +15356,14 @@ window.ITEMS = [
     image: "",
     note: "", noteKo: "",
   },
+  {
+    id: "dragonwing", name: "Dragonwing", category: "Air",
+    aliases: [],
+    value: 450000, demand: null, trend: null, tradeable: true, limited: false, stock: null,
+    stats: { pvp: null, vfm: null, diff: null },
+    obtain: "", updated: "2027-01-02",
+    history: [{"date": "2027-01-02", "value": 450000}],
+    image: "",
+    note: "", noteKo: "",
+  },
 ];
