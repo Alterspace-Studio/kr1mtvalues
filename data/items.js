@@ -2584,10 +2584,10 @@ window.ITEMS = [
   {
     id: "dual-minigun", name: "Dual Minigun", category: "Other",
     aliases: ["듀얼 미니건", ],
-    value: 250000, range: [250000, 300000], demand: 5, trend: "down", tradeable: true, limited: true, stock: null,
+    value: 500000, range: [500000, "+"], demand: 5, trend: "up", tradeable: true, limited: true, stock: null,
     stats: { pvp: null, vfm: null },
-    obtain: "", updated: "2026-11-22",
-    history: [{"date": "2026-10-18", "value": 350000}, {"date": "2026-11-22", "value": 300000}],
+    obtain: "", updated: "2027-01-02",
+    history: [{"date": "2026-10-18", "value": 350000}, {"date": "2026-11-22", "value": 300000}, {"date": "2027-01-02", "value": 500000}],
     image: "images/dual-minigun.png",
     note: "", noteKo: "",
   },
