@@ -113,15 +113,15 @@ main { max-width: 1200px; margin: 0 auto; padding: 8px 24px 24px; }
 
 /* ---------- 도구 줄 ---------- */
 .toolbar { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; margin: 6px 0 14px; }
-input[type=search], select, .trade-input { border-radius: var(--pill); padding: 9px 18px; outline-offset: 2px; }
+input[type=search], select, .trade-input { border-radius: 4px; padding: 9px 14px; outline-offset: 2px; box-shadow: none; border: 1px solid var(--line); background: transparent; }
 input[type=search]:focus, .trade-input:focus { box-shadow: var(--sh-in); outline: none; }
 select { cursor: pointer; }
 #search, #chSearch { flex: 1 1 260px; min-width: 0; }
 .chips { display: flex; flex-wrap: wrap; gap: 8px; }
-.chip { padding: 6px 15px; border-radius: var(--pill); cursor: pointer; font-size: 14px; color: var(--muted); }
-.chip:hover { box-shadow: var(--sh-m); color: var(--text); }
-.chip.active { box-shadow: var(--sh-press); color: var(--text); font-weight: 700; }
-.chip.active::before { content: ""; display: inline-block; width: 6px; height: 6px; border-radius: 50%; background: var(--grad); margin-right: 7px; vertical-align: 2px; }
+.chip { padding: 6px 12px; border-radius: 4px; cursor: pointer; font-size: 14px; color: var(--muted); box-shadow: none; background: transparent; }
+.chip:hover { box-shadow: none; color: var(--text); background: var(--sunk); }
+.chip.active { box-shadow: inset 0 -2px 0 var(--accent); color: var(--accent); font-weight: 700; background: transparent; }
+.chip.active::before { content: none; }
 .check { font-size: 14px; color: var(--muted); display: flex; gap: 6px; align-items: center; cursor: pointer; }
 .check input { accent-color: var(--g2); width: 16px; height: 16px; }
 .count { color: var(--faint); font-size: 13px; margin: 0 0 14px; }
