@@ -568,10 +568,10 @@ window.ITEMS = [
   {
       id: "cursed-heli", name: "Cursed Heli", category: "Air",
       aliases: ["Cursed Helicopter", "커스드 헬기"],
-      value: 600000, demand: 7, trend: null, tradeable: true, limited: true, stock: null,
+      value: 450000, range: [450000, 550000], demand: 7, trend: "down", tradeable: true, limited: true, stock: null,
       stats: { pvp: 7, vfm: null },
-      obtain: "", updated: "2026-12-01",
-      history: [{"date": "2026-11", "value": 700000}, {"date": "2026-12-01", "value": 600000}],
+      obtain: "", updated: "2027-01-02",
+      history: [{"date": "2026-11", "value": 700000}, {"date": "2026-12-01", "value": 600000}, {"date": "2027-01-02", "value": 550000}],
       image: "images/cursed-heli.png",
       note: "Helicopter.", noteKo: "헬기.",
     },
