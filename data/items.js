@@ -4220,10 +4220,10 @@ window.ITEMS = [
   {
     id: "master-warmaul", name: "Master Warmaul", category: "Land",
     aliases: [],
-    value: 120000, demand: 6, trend: "stable", tradeable: true, limited: false, stock: null, rarity: "Exotic",
+    value: 900000, range: [900000, "+"], demand: 6, trend: "up", tradeable: true, limited: false, stock: null, rarity: "Exotic",
     stats: { pvp: null, vfm: null },
-    obtain: "", updated: "2026-09-10",
-    history: [{"date": "2025-10-30", "value": 100000}, {"date": "2026-09-10", "value": 120000}],
+    obtain: "", updated: "2027-01-02",
+    history: [{"date": "2025-10-30", "value": 100000}, {"date": "2026-09-10", "value": 120000}, {"date": "2027-01-02", "value": 900000}],
     image: "images/master-warmaul.png",
     note: "Armored Vehicle. Released 2025-06-28.", noteKo: "2025-06-28 출시.",
   },
