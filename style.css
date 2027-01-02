@@ -76,11 +76,12 @@ h4 { margin: 0 0 8px; font-size: 12px; color: var(--accent); text-transform: upp
 input[type=search], select, .trade-input { background: var(--bg); border: 0; box-shadow: var(--sh-s); }
 .btn, .chip, .lang, .theme-btn, .tab, .close, .card { transition: box-shadow .18s ease, color .18s ease; }
 
-/* ---------- 상단 ---------- */
+/* ---------- 상단: 심플한 플랫 UI ---------- */
 .top {
   position: sticky; top: 0; z-index: 5;
-  display: flex; align-items: center; gap: 14px; flex-wrap: wrap;
-  max-width: 1200px; margin: 0 auto; padding: 14px 24px 12px; background: var(--bg);
+  display: flex; align-items: center; gap: 18px; flex-wrap: wrap;
+  max-width: 1200px; margin: 0 auto; padding: 12px 24px;
+  background: var(--bg); border-bottom: 1px solid var(--line);
 }
 .brand { display: flex; gap: 10px; align-items: center; font-weight: 700; letter-spacing: -.01em; white-space: nowrap; font-size: 17px; }
 .logo {
@@ -93,11 +94,12 @@ input[type=search], select, .trade-input { background: var(--bg); border: 0; box
 .flag { width: 18px; height: 18px; flex: none; }
 .tabs { display: flex; gap: 8px; }
 .tab {
-  padding: 7px 16px; border-radius: var(--pill); color: var(--muted); cursor: pointer;
+  padding: 7px 12px; border-radius: 4px; color: var(--muted); cursor: pointer;
   font-size: 14px; font-weight: 600; white-space: nowrap;
+  box-shadow: none; background: transparent;
 }
-.tab:hover { box-shadow: var(--sh-m); color: var(--text); }
-.tab.active, .tab:active { box-shadow: var(--sh-press); color: var(--text); }
+.tab:hover { color: var(--text); background: var(--sunk); box-shadow: none; }
+.tab.active, .tab:active { color: var(--accent); background: transparent; box-shadow: inset 0 -2px 0 var(--accent); }
 .updated { margin-left: auto; color: var(--faint); font-size: 13px; }
 .lang, .theme-btn { padding: 7px 14px; border-radius: var(--pill); cursor: pointer; font-size: 14px; font-weight: 600; }
 .theme-btn { width: 38px; height: 38px; padding: 0; display: grid; place-items: center; }
