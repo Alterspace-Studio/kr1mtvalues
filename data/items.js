@@ -4441,10 +4441,10 @@ window.ITEMS = [
   {
     id: "minigun-drone", name: "Minigun Drone", category: "Drone",
     aliases: ["미니건드론", ],
-    value: 300000, range: [300000, 400000], demand: 5, trend: "up", tradeable: true, limited: true, stock: null,
+    value: 700000, demand: 5, trend: "up", tradeable: true, limited: true, stock: null,
     stats: { pvp: null, vfm: null },
-    obtain: "", updated: "2026-11-22",
-    history: [{"date": "2026-09-18", "value": 200000}, {"date": "2026-11-22", "value": 400000}],
+    obtain: "", updated: "2027-01-02",
+    history: [{"date": "2026-09-18", "value": 200000}, {"date": "2026-11-22", "value": 400000}, {"date": "2027-01-02", "value": 700000}],
     image: "images/minigun-drone.png",
     note: "", noteKo: "",
   },
