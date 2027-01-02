@@ -1340,10 +1340,10 @@ window.ITEMS = [
   {
       id: "anti-vehicle-rifle", name: "Anti-Vehicle Rifle", category: "Other",
       aliases: ["안티비히클라이플", ],
-      value: 350000, demand: 4, trend: "up", tradeable: true, limited: true, stock: null,
+      value: 700000, range: [700000, "+"], demand: 4, trend: "up", tradeable: true, limited: true, stock: null,
       stats: { pvp: null, vfm: null },
-      obtain: "", updated: "2026-11-22",
-      history: [{"date": "2026-09-10", "value": 175000}, {"date": "2026-11-22", "value": 350000}],
+      obtain: "", updated: "2027-01-02",
+      history: [{"date": "2026-09-10", "value": 175000}, {"date": "2026-11-22", "value": 350000}, {"date": "2027-01-02", "value": 700000}],
       image: "images/anti-vehicle-rifle.png",
       note: "", noteKo: "",
     },
