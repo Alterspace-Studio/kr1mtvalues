@@ -185,10 +185,10 @@ window.ITEMS = [
   {
     id: "le-missouri", name: "LE Missouri", category: "Naval",
     aliases: ["Missouri", "USS Missouri", "리주리", "리미주리", "미주리"],
-    value: 520000, demand: 6, trend: "up", tradeable: true, limited: true, stock: null,
+    value: 900000, range: [900000, "+"], demand: 6, trend: "up", tradeable: true, limited: true, stock: null,
     stats: { pvp: null, vfm: null },
-    obtain: "USS Missouri Crate", updated: "2026-05-12",
-    history: [{"date": "2025-12", "value": 980000}, {"date": "2026-01", "value": 480000}, {"date": "2026-03", "value": 200000}, {"date": "2026-05", "value": 520000}],
+    obtain: "USS Missouri Crate", updated: "2027-01-02",
+    history: [{"date": "2025-12", "value": 980000}, {"date": "2026-01", "value": 480000}, {"date": "2026-03", "value": 200000}, {"date": "2026-05", "value": 520000}, {"date": "2027-01-02", "value": 900000}],
     image: "images/le-missouri.png",
     video: "Wcr1LF7sthA",
     note: "Warship. Released 2025-11-29.", noteKo: "전함. 2025-11-29 출시.",
